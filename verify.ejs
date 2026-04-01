@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <title>Verify Email</title>
+    </head>
+    <body>
+      <h1>Email Verification</h1>
+        <form action="/verify" method="POST">
+            <input type="hidden" name="email" value="<%= email %>">
+                <input type="text" name="otp" placeholder="Enter OTP" required /><br><br>
+                    <button type="submit">Verify</button>
+                      </form>
+                      </body>
+                      </html>
